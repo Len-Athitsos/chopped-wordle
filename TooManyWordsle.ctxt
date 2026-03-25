@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=TooManyWordsle
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=jj
+comment2.target=void\ puzzle(java.util.ArrayList)
+comment3.params=s
+comment3.target=void\ pln(java.lang.String)
+numComments=4
